@@ -3,7 +3,9 @@ public class PetljaWhile {
 
 
         int a = 4;
-        System.out.println("Minus iza " + a--);
+        System.out.println("Minus iza " + a--
+
+        );
         int b = 20;
         System.out.println("Minus ispred " + --b);
 /*        while (a <= 30) {
