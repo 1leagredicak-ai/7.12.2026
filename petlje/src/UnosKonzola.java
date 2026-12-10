@@ -9,7 +9,7 @@ public class UnosKonzola {
         int b=sc.nextInt();
 
         System.out.println("Prvi broj je:  "+a+", a drugi broj:"+b);
-        System.out.println("zbroj brojeva: "+(a-b));
+        System.out.println("zbroj brojeva: "+(a+b));
 
     }
 }
